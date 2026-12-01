@@ -83,7 +83,7 @@ window.DRAGON_LEARNING = {
     {name:'One Useful Thing',kind:'newsletter',url:'https://www.oneusefulthing.org/',note:'Evidence-led guidance for using AI thoughtfully at work.'},
     {name:'Travel Tech Essentialist',kind:'newsletter',url:'https://traveltechessentialist.substack.com/',note:'Travel-platform, investment, and technology-shift analysis.'},
     {name:'AI Snake Oil',kind:'newsletter',url:'https://www.normaltech.ai/',note:'A valuable skeptical lens for evaluating AI claims and risks.'},
-    {name:'The Batch',kind:'newsletter',url:'https://www.deeplearning.ai/the-batch/',note:'Weekly expert framing of important AI developments.'},
+    {name:'The Batch',kind:'newsletter',url:'https://www.deeplearning.ai/the-batch',note:'Weekly expert framing of important AI developments.'},
     {name:'OpenAI Academy',kind:'learning',url:'https://academy.openai.com/',note:'Current first-party learning for ChatGPT, Codex, work, and small business.'},
     {name:'Anthropic AI Fluency',kind:'learning',url:'https://academy.claude.com/courses/ai-fluency-framework-foundations',note:'A practical, model-independent framework for collaborating with AI.'},
     {name:'Elements of AI',kind:'learning',url:'https://www.elementsofai.com/',note:'A durable, nontechnical introduction to AI.'},
@@ -104,10 +104,10 @@ window.DRAGON_LEARNING = {
     ,{name:'Travel Trends for Tour Operators',kind:'web',url:'https://www.rezgo.com/blog/global-travel-trends-2026-what-tour-and-activity-operators-need-to-know/',note:'Rezgo offers an operator-focused view of AI and demand trends for tours and activities.'}
     ,{name:'Adventure Travel Education',kind:'web',url:'https://learn.adventuretravel.biz/education/',note:'The Adventure Travel Trade Association publishes education grounded in the adventure-travel community.'}
     ,{name:"There's An AI For That",kind:'web',url:'https://theresanaiforthat.com/',note:'A broad discovery directory for exploring AI tools; evaluate privacy, cost, and credibility before adopting anything listed.'}
-    ,{name:'FutureTools',kind:'web',url:'https://www.futuretools.io/',note:'Matt Wolfe curates AI tools and news for quick discovery; verify current product details at the original source.'}
+    ,{name:'FutureTools',kind:'web',url:'https://futuretools.io/',note:'Matt Wolfe curates AI tools and news for quick discovery; verify current product details at the original source.'}
     ,{name:'Product Hunt: Artificial Intelligence',kind:'web',url:'https://www.producthunt.com/topics/artificial-intelligence',note:'A high-volume discovery feed for new AI products; useful for scanning, not as a quality endorsement.'}
     ,{name:'The Rundown AI',kind:'newsletter',url:'https://www.therundown.ai/',note:'A frequent, concise AI-news briefing for maintaining awareness of major releases.'}
-    ,{name:"Ben's Bites",kind:'newsletter',url:'https://bensbites.com/',note:'Ben Tossell shares frequent AI product and workflow discoveries with a practical builder perspective.'}
+    ,{name:"Ben's Bites",kind:'newsletter',url:'https://www.bensbites.com/',note:'Ben Tossell shares frequent AI product and workflow discoveries with a practical builder perspective.'}
     ,{name:'Introduction to Generative AI',kind:'learning',url:'https://www.skills.google/course_templates/536',note:'Google provides a short first-party introduction to generative AI and how it differs from traditional machine learning.'}
     ,{name:'AI for Marketers',kind:'learning',url:'https://academy.hubspot.com/courses/AI-for-Marketers',note:'HubSpot Academy teaches practical AI uses for content, email, social media, and campaign reporting.'}
     ,{name:'Generative AI for Everyone',kind:'learning',url:'https://www.coursera.org/learn/generative-ai-for-everyone',note:'Andrew Ng and DeepLearning.AI explain generative AI through a nontechnical business-strategy lens.'}
