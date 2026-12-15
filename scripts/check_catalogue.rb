@@ -5,7 +5,7 @@ require 'date'
 require 'net/http'
 require 'uri'
 
-source = File.read(File.expand_path('../resources.js', __dir__))
+source = File.read(File.expand_path('../resources.js', __dir__), encoding: 'UTF-8')
 today = Date.today
 
 review_rules = {
